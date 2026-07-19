@@ -1,0 +1,6 @@
+{
+  "name": "Nok Chaiwat Football Club",
+  "description": "ระบบจัดการสโมสรฟุตบอลมืออาชีพ (Professional Club Management System) ที่ครอบคลุมทั้ง แดชบอร์ด บัญชีทีม สถิตินักเตะ เช็คชื่อกิจกรรม แผนการเล่น 2D ระบบสั่งชุดแข่ง และจัดทัวร์นาเมนต์",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

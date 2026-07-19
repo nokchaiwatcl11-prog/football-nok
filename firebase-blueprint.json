@@ -1,0 +1,28 @@
+{
+  "entities": {
+    "FullClubState": {
+      "title": "FullClubState",
+      "description": "The entire football club management state containing players, transactions, and settings.",
+      "type": "object",
+      "properties": {
+        "players": { "type": "array", "description": "List of players" },
+        "categories": { "type": "array", "description": "Finance categories" },
+        "transactions": { "type": "array", "description": "Financial transactions" },
+        "events": { "type": "array", "description": "Club events and match attendances" },
+        "tacticalBoard": { "type": "object", "description": "Tactical board settings" },
+        "jerseyOrders": { "type": "array", "description": "Jersey size orders" },
+        "tournamentTeams": { "type": "array", "description": "Tournament teams" },
+        "tournamentMatches": { "type": "array", "description": "Tournament matches" },
+        "tournamentConfig": { "type": "object", "description": "Tournament metadata configuration" },
+        "accessLogs": { "type": "array", "description": "Access log entries" }
+      },
+      "required": ["players", "categories", "transactions", "events", "tacticalBoard", "jerseyOrders", "tournamentTeams", "tournamentMatches", "tournamentConfig"]
+    }
+  },
+  "firestore": {
+    "nok_fc/{docId}": {
+      "schema": "FullClubState",
+      "description": "Contains the main club state document representing all dynamic sync data."
+    }
+  }
+}
